@@ -33,7 +33,6 @@ Analyzed coffee shop transaction data to identify sales trends, product performa
 ## 📈 Dashboard Preview
 ![Coffee Shop Sales Dashboard](Dashboard_Preview.png)
 
-
 ## 📁 Project Files
 
 - Python notebook – Data cleaning and exploratory data analysis.
