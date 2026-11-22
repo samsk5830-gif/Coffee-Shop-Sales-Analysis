@@ -31,7 +31,7 @@ Analyzed coffee shop transaction data to identify sales trends, product performa
 - Packaged Chocolate was the lowest-selling category.
 
 ## 📈 Dashboard Preview
-![Coffee Shop Sales Dashboard](Dashboard_Preview.png)
+<img width="579" height="327" alt="Screenshot 2026-11-06 180522" src="https://github.com/user-attachments/assets/a407f7a2-eeb6-42d1-8a12-d48e6a04954d" />
 
 ## 📁 Project Files
 
