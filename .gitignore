@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs (regenerate with `python scripts/run_analysis.py`)
+outputs/figures/*.png
+outputs/reports/*.csv
+outputs/reports/report.md
+
+# Local data (keep the bundled sample dataset)
+data/*.csv
+data/*.xlsx
+!data/sample/*.csv
